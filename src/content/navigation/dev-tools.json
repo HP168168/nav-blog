@@ -4,25 +4,36 @@
   "order": 2,
   "links": [
     {
+      "title": "在线markdown编辑器",
+      "url": "https://mdeditor.us.ci/",
+      "description": "在线markdown编辑器，支持移动版",
+      "icon": "🌐",
+      "tag": "免费",
+      "visible": true
+    },
+    {
       "title": "GitHub",
       "url": "https://github.com",
       "description": "全球最大的开源代码托管与协作平台。",
       "icon": "🐙",
-      "tag": "必备"
+      "tag": "必备",
+      "visible": true
     },
     {
       "title": "Cloudflare",
       "url": "https://cloudflare.com",
       "description": "全球 CDN、免费 Pages 静态托管与边缘计算服务。",
       "icon": "☁️",
-      "tag": "免备案"
+      "tag": "免备案",
+      "visible": true
     },
     {
       "title": "Vercel",
       "url": "https://vercel.com",
       "description": "全球顶尖的前端与 Serverless 部署托管平台。",
       "icon": "▲",
-      "tag": "一键上线"
+      "tag": "一键上线",
+      "visible": true
     }
   ]
 }
