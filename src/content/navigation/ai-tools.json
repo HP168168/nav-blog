@@ -4,6 +4,14 @@
   "order": 1,
   "links": [
     {
+      "title": "千问办公下载",
+      "url": "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-rentuibangDownload1328_setup-x64.exe",
+      "description": "千问办公下载",
+      "icon": "🌐",
+      "tag": "免费",
+      "visible": true
+    },
+    {
       "title": "DeepSeek",
       "url": "https://chat.deepseek.com",
       "description": "国产开源领军大模型，推理能力极强。",
